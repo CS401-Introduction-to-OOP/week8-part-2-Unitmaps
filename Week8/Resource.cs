@@ -1,6 +1,6 @@
 namespace Task;
 
-abstract class Resource
+public abstract class Resource
 {
     public string Name {get; protected set;}
     public bool IsOpen {get; protected set;}
